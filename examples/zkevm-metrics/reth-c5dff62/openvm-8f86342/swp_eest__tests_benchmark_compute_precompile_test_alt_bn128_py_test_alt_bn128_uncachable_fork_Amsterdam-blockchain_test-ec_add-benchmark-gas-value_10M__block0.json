@@ -1,0 +1,62 @@
+{
+  "name": "eest__tests_benchmark_compute_precompile_test_alt_bn128_py_test_alt_bn128_uncachable_fork_Amsterdam-blockchain_test-ec_add-benchmark-gas-value_10M__block0",
+  "timestamp_completed": "2026-07-30T16:49:47.959825798Z",
+  "metadata": {
+    "block_index": 0,
+    "block_number": 1,
+    "block_used_gas": 9999871,
+    "chain_id": 1,
+    "fixture_format": "eest",
+    "network": "Amsterdam",
+    "opcode_count": {
+      "ADD": 9,
+      "CALLDATACOPY": 1,
+      "CALLDATALOAD": 2,
+      "CALLDATASIZE": 33843,
+      "CALLER": 6,
+      "DUP1": 14,
+      "DUP2": 11,
+      "DUP3": 12,
+      "EQ": 18,
+      "GAS": 67680,
+      "GT": 33848,
+      "ISZERO": 2,
+      "JUMP": 4,
+      "JUMPDEST": 33874,
+      "JUMPI": 33868,
+      "MOD": 2,
+      "MUL": 4,
+      "NUMBER": 1,
+      "PC": 33840,
+      "POP": 33852,
+      "PUSH0": 34,
+      "PUSH1": 135407,
+      "PUSH2": 25,
+      "PUSH20": 6,
+      "PUSH3": 2,
+      "PUSH32": 4,
+      "PUSH4": 67680,
+      "RETURN": 4,
+      "SLOAD": 16,
+      "SSTORE": 19,
+      "STATICCALL": 33840,
+      "STOP": 3,
+      "SUB": 33845,
+      "SWAP1": 5,
+      "SWAP2": 4,
+      "SWAP3": 4,
+      "TIMESTAMP": 2
+    },
+    "original_test_name": "tests/benchmark/compute/precompile/test_alt_bn128.py::test_alt_bn128_uncachable[fork_Amsterdam-blockchain_test-ec_add-benchmark-gas-value_10M]",
+    "source_path": "blockchain_tests/for_amsterdam_at_0010M/compute/precompile/alt_bn128/alt_bn128_uncachable.json",
+    "target_opcode": "BN128_ADD"
+  },
+  "proving": {
+    "success": {
+      "output_matched": true,
+      "proof_size": 316119,
+      "proving_time_ms": 2622,
+      "verification_time_ms": 13
+    }
+  }
+}

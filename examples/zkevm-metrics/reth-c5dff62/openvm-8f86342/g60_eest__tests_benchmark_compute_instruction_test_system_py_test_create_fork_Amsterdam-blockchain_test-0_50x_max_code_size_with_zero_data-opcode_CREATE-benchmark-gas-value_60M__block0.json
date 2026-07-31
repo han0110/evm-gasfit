@@ -1,0 +1,59 @@
+{
+  "name": "eest__tests_benchmark_compute_instruction_test_system_py_test_create_fork_Amsterdam-blockchain_test-0_50x_max_code_size_with_zero_data-opcode_CREATE-benchmark-gas-value_60M__block0",
+  "timestamp_completed": "2026-07-27T06:30:53.700088189Z",
+  "metadata": {
+    "block_index": 0,
+    "block_number": 1,
+    "block_used_gas": 60000000,
+    "chain_id": 1,
+    "fixture_format": "eest",
+    "network": "Amsterdam",
+    "opcode_count": {
+      "ADD": 9,
+      "CALLDATALOAD": 2,
+      "CALLDATASIZE": 2,
+      "CALLER": 6,
+      "CREATE": 12,
+      "DUP1": 22,
+      "DUP2": 27,
+      "DUP3": 24,
+      "EQ": 18,
+      "EXTCODECOPY": 4,
+      "GT": 8,
+      "ISZERO": 2,
+      "JUMP": 4,
+      "JUMPDEST": 38,
+      "JUMPI": 28,
+      "MOD": 2,
+      "MUL": 4,
+      "NUMBER": 1,
+      "POP": 20,
+      "PUSH0": 34,
+      "PUSH1": 77,
+      "PUSH2": 25,
+      "PUSH20": 10,
+      "PUSH3": 14,
+      "PUSH32": 4,
+      "RETURN": 12,
+      "SLOAD": 16,
+      "SSTORE": 19,
+      "STOP": 2,
+      "SUB": 5,
+      "SWAP1": 5,
+      "SWAP2": 4,
+      "SWAP3": 4,
+      "TIMESTAMP": 2
+    },
+    "original_test_name": "tests/benchmark/compute/instruction/test_system.py::test_create[fork_Amsterdam-blockchain_test-0.50x max code size with zero data-opcode_CREATE-benchmark-gas-value_60M]",
+    "source_path": "blockchain_tests/for_amsterdam_at_0060M/compute/instruction/system/create.json",
+    "target_opcode": "CREATE"
+  },
+  "proving": {
+    "success": {
+      "output_matched": true,
+      "proof_size": 268071,
+      "proving_time_ms": 1151,
+      "verification_time_ms": 12
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "name": "eest__tests_benchmark_compute_instruction_test_call_context_py_test_calldataload_fork_Amsterdam-blockchain_test-zero_data_False-calldata_size_32-benchmark-gas-value_5M__block0",
+  "timestamp_completed": "2026-07-30T15:39:21.955037394Z",
+  "metadata": {
+    "block_index": 0,
+    "block_number": 1,
+    "block_used_gas": 5000000,
+    "chain_id": 1,
+    "fixture_format": "eest",
+    "network": "Amsterdam",
+    "opcode_count": {
+      "ADD": 9,
+      "CALLDATALOAD": 1026,
+      "CALLDATASIZE": 2,
+      "CALLER": 6,
+      "DUP1": 14,
+      "DUP2": 11,
+      "DUP3": 12,
+      "EQ": 18,
+      "GT": 8,
+      "ISZERO": 2,
+      "JUMP": 4,
+      "JUMPDEST": 35,
+      "JUMPI": 28,
+      "MOD": 2,
+      "MUL": 4,
+      "NUMBER": 1,
+      "POP": 12,
+      "PUSH0": 1059,
+      "PUSH1": 45,
+      "PUSH2": 25,
+      "PUSH20": 6,
+      "PUSH3": 2,
+      "PUSH32": 4,
+      "RETURN": 4,
+      "SLOAD": 16,
+      "SSTORE": 19,
+      "STOP": 2,
+      "SUB": 5,
+      "SWAP1": 5,
+      "SWAP2": 4,
+      "SWAP3": 4,
+      "TIMESTAMP": 2
+    },
+    "original_test_name": "tests/benchmark/compute/instruction/test_call_context.py::test_calldataload[fork_Amsterdam-blockchain_test-zero_data_False-calldata_size_32-benchmark-gas-value_5M]",
+    "source_path": "blockchain_tests/for_amsterdam_at_0005M/compute/instruction/call_context/calldataload.json",
+    "target_opcode": "CALLDATALOAD"
+  },
+  "proving": {
+    "success": {
+      "output_matched": true,
+      "proof_size": 268071,
+      "proving_time_ms": 915,
+      "verification_time_ms": 12
+    }
+  }
+}

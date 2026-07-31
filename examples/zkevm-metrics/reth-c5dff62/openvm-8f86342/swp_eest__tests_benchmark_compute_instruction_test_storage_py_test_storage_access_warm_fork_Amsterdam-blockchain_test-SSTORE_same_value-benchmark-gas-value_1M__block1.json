@@ -1,0 +1,58 @@
+{
+  "name": "eest__tests_benchmark_compute_instruction_test_storage_py_test_storage_access_warm_fork_Amsterdam-blockchain_test-SSTORE_same_value-benchmark-gas-value_1M__block1",
+  "timestamp_completed": "2026-07-30T15:19:34.462354485Z",
+  "metadata": {
+    "block_index": 1,
+    "block_number": 2,
+    "block_used_gas": 1000000,
+    "chain_id": 1,
+    "fixture_format": "eest",
+    "network": "Amsterdam",
+    "opcode_count": {
+      "ADD": 9,
+      "CALLDATALOAD": 2,
+      "CALLDATASIZE": 2,
+      "CALLER": 6,
+      "DUP1": 7980,
+      "DUP2": 11,
+      "DUP3": 12,
+      "EQ": 18,
+      "GT": 8,
+      "ISZERO": 2,
+      "JUMP": 7969,
+      "JUMPDEST": 8000,
+      "JUMPI": 28,
+      "MOD": 2,
+      "MUL": 4,
+      "NUMBER": 1,
+      "PC": 7965,
+      "POP": 12,
+      "PUSH0": 34,
+      "PUSH1": 8012,
+      "PUSH2": 25,
+      "PUSH20": 6,
+      "PUSH3": 2,
+      "PUSH32": 4,
+      "PUSH4": 7965,
+      "RETURN": 4,
+      "SLOAD": 17,
+      "SSTORE": 7985,
+      "STOP": 2,
+      "SUB": 7970,
+      "SWAP1": 5,
+      "SWAP2": 4,
+      "SWAP3": 4,
+      "TIMESTAMP": 2
+    },
+    "original_test_name": "tests/benchmark/compute/instruction/test_storage.py::test_storage_access_warm[fork_Amsterdam-blockchain_test-SSTORE same value-benchmark-gas-value_1M]",
+    "source_path": "blockchain_tests/for_amsterdam_at_0001M/compute/instruction/storage/storage_access_warm.json"
+  },
+  "proving": {
+    "success": {
+      "output_matched": true,
+      "proof_size": 268071,
+      "proving_time_ms": 1518,
+      "verification_time_ms": 12
+    }
+  }
+}

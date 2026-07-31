@@ -1,0 +1,60 @@
+{
+  "name": "eest__tests_benchmark_compute_precompile_test_modexp_py_test_modexp_fork_Amsterdam-blockchain_test-mod_odd_256b_exp_1024-benchmark-gas-value_5M__block0",
+  "timestamp_completed": "2026-07-30T16:09:11.430409686Z",
+  "metadata": {
+    "block_index": 0,
+    "block_number": 1,
+    "block_used_gas": 5000000,
+    "chain_id": 1,
+    "fixture_format": "eest",
+    "network": "Amsterdam",
+    "opcode_count": {
+      "ADD": 9,
+      "CALLDATACOPY": 1,
+      "CALLDATALOAD": 2,
+      "CALLDATASIZE": 7,
+      "CALLER": 6,
+      "DUP1": 14,
+      "DUP2": 11,
+      "DUP3": 12,
+      "EQ": 18,
+      "GAS": 4,
+      "GT": 8,
+      "ISZERO": 2,
+      "JUMP": 4,
+      "JUMPDEST": 35,
+      "JUMPI": 28,
+      "MOD": 2,
+      "MUL": 4,
+      "NUMBER": 1,
+      "POP": 16,
+      "PUSH0": 47,
+      "PUSH1": 51,
+      "PUSH2": 25,
+      "PUSH20": 6,
+      "PUSH3": 2,
+      "PUSH32": 4,
+      "RETURN": 4,
+      "SLOAD": 16,
+      "SSTORE": 19,
+      "STATICCALL": 4,
+      "STOP": 2,
+      "SUB": 5,
+      "SWAP1": 5,
+      "SWAP2": 4,
+      "SWAP3": 4,
+      "TIMESTAMP": 2
+    },
+    "original_test_name": "tests/benchmark/compute/precompile/test_modexp.py::test_modexp[fork_Amsterdam-blockchain_test-mod_odd_256b_exp_1024-benchmark-gas-value_5M]",
+    "source_path": "blockchain_tests/for_amsterdam_at_0005M/compute/precompile/modexp/modexp.json",
+    "target_opcode": "MODEXP"
+  },
+  "proving": {
+    "success": {
+      "output_matched": true,
+      "proof_size": 316119,
+      "proving_time_ms": 2287,
+      "verification_time_ms": 13
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "name": "eest__tests_benchmark_compute_instruction_test_control_flow_py_test_pc_op_fork_Amsterdam-blockchain_test-benchmark-gas-value_1M__block0",
+  "timestamp_completed": "2026-07-30T15:09:36.188809043Z",
+  "metadata": {
+    "block_index": 0,
+    "block_number": 1,
+    "block_used_gas": 1000000,
+    "chain_id": 1,
+    "fixture_format": "eest",
+    "network": "Amsterdam",
+    "opcode_count": {
+      "ADD": 9,
+      "CALLDATACOPY": 1,
+      "CALLDATALOAD": 2,
+      "CALLDATASIZE": 458,
+      "CALLER": 6,
+      "DUP1": 14,
+      "DUP2": 11,
+      "DUP3": 12,
+      "EQ": 18,
+      "GAS": 455,
+      "GT": 8,
+      "ISZERO": 2,
+      "JUMP": 4,
+      "JUMPDEST": 35,
+      "JUMPI": 28,
+      "MOD": 2,
+      "MUL": 4,
+      "NUMBER": 1,
+      "PC": 464896,
+      "POP": 466,
+      "PUSH0": 1401,
+      "PUSH1": 45,
+      "PUSH2": 25,
+      "PUSH20": 461,
+      "PUSH3": 2,
+      "PUSH32": 4,
+      "RETURN": 4,
+      "SLOAD": 16,
+      "SSTORE": 19,
+      "STATICCALL": 455,
+      "STOP": 456,
+      "SUB": 5,
+      "SWAP1": 5,
+      "SWAP2": 4,
+      "SWAP3": 4,
+      "TIMESTAMP": 2
+    },
+    "original_test_name": "tests/benchmark/compute/instruction/test_control_flow.py::test_pc_op[fork_Amsterdam-blockchain_test-benchmark-gas-value_1M]",
+    "source_path": "blockchain_tests/for_amsterdam_at_0001M/compute/instruction/control_flow/pc_op.json",
+    "target_opcode": "PC"
+  },
+  "proving": {
+    "success": {
+      "output_matched": true,
+      "proof_size": 268071,
+      "proving_time_ms": 1601,
+      "verification_time_ms": 12
+    }
+  }
+}

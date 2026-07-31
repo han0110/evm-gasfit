@@ -1,0 +1,60 @@
+{
+  "name": "eest__tests_benchmark_compute_instruction_test_log_py_test_log_benchmark_fork_Amsterdam-blockchain_test-log_size_32-mem_size_32-opcode_LOG4-benchmark-gas-value_60M__block0",
+  "timestamp_completed": "2026-07-27T06:01:43.672995045Z",
+  "metadata": {
+    "block_index": 0,
+    "block_number": 1,
+    "block_used_gas": 60000000,
+    "chain_id": 1,
+    "fixture_format": "eest",
+    "network": "Amsterdam",
+    "opcode_count": {
+      "ADD": 9,
+      "CALLDATALOAD": 2,
+      "CALLDATASIZE": 2,
+      "CALLER": 6,
+      "CODECOPY": 4,
+      "DUP1": 111642,
+      "DUP2": 11,
+      "DUP3": 12,
+      "DUP6": 27907,
+      "EQ": 18,
+      "GT": 8,
+      "ISZERO": 2,
+      "JUMP": 4,
+      "JUMPDEST": 38,
+      "JUMPI": 28,
+      "LOG4": 27907,
+      "MOD": 2,
+      "MUL": 4,
+      "NUMBER": 1,
+      "POP": 12,
+      "PUSH0": 27941,
+      "PUSH1": 57,
+      "PUSH2": 25,
+      "PUSH20": 6,
+      "PUSH3": 6,
+      "PUSH32": 8,
+      "RETURN": 4,
+      "SLOAD": 16,
+      "SSTORE": 19,
+      "STOP": 2,
+      "SUB": 5,
+      "SWAP1": 5,
+      "SWAP2": 4,
+      "SWAP3": 4,
+      "TIMESTAMP": 2
+    },
+    "original_test_name": "tests/benchmark/compute/instruction/test_log.py::test_log_benchmark[fork_Amsterdam-blockchain_test-log_size_32-mem_size_32-opcode_LOG4-benchmark-gas-value_60M]",
+    "source_path": "blockchain_tests/for_amsterdam_at_0060M/compute/instruction/log/log_benchmark.json",
+    "target_opcode": "LOG4"
+  },
+  "proving": {
+    "success": {
+      "output_matched": true,
+      "proof_size": 268071,
+      "proving_time_ms": 1530,
+      "verification_time_ms": 13
+    }
+  }
+}

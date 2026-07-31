@@ -1,0 +1,62 @@
+{
+  "name": "eest__tests_benchmark_compute_precompile_test_sha256_py_test_sha256_uncachable_fork_Amsterdam-blockchain_test-size_1024-benchmark-gas-value_5M__block0",
+  "timestamp_completed": "2026-07-30T16:15:11.951384944Z",
+  "metadata": {
+    "block_index": 0,
+    "block_number": 1,
+    "block_used_gas": 4999365,
+    "chain_id": 1,
+    "fixture_format": "eest",
+    "network": "Amsterdam",
+    "opcode_count": {
+      "ADD": 9,
+      "CALLDATACOPY": 1,
+      "CALLDATALOAD": 2,
+      "CALLDATASIZE": 3,
+      "CALLER": 6,
+      "DUP1": 14,
+      "DUP2": 11,
+      "DUP3": 12,
+      "EQ": 18,
+      "GAS": 16840,
+      "GT": 8428,
+      "ISZERO": 2,
+      "JUMP": 4,
+      "JUMPDEST": 8454,
+      "JUMPI": 8448,
+      "MOD": 2,
+      "MUL": 4,
+      "NUMBER": 1,
+      "PC": 8420,
+      "POP": 8432,
+      "PUSH0": 34,
+      "PUSH1": 33727,
+      "PUSH2": 8445,
+      "PUSH20": 6,
+      "PUSH3": 2,
+      "PUSH32": 4,
+      "PUSH4": 16840,
+      "RETURN": 4,
+      "SLOAD": 16,
+      "SSTORE": 19,
+      "STATICCALL": 8420,
+      "STOP": 3,
+      "SUB": 8425,
+      "SWAP1": 5,
+      "SWAP2": 4,
+      "SWAP3": 4,
+      "TIMESTAMP": 2
+    },
+    "original_test_name": "tests/benchmark/compute/precompile/test_sha256.py::test_sha256_uncachable[fork_Amsterdam-blockchain_test-size_1024-benchmark-gas-value_5M]",
+    "source_path": "blockchain_tests/for_amsterdam_at_0005M/compute/precompile/sha256/sha256_uncachable.json",
+    "target_opcode": "SHA2-256"
+  },
+  "proving": {
+    "success": {
+      "output_matched": true,
+      "proof_size": 268071,
+      "proving_time_ms": 1952,
+      "verification_time_ms": 13
+    }
+  }
+}

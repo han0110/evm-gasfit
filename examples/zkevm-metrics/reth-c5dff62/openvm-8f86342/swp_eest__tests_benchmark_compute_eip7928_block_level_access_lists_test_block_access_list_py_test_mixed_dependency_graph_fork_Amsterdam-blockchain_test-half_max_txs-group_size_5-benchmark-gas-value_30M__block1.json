@@ -1,0 +1,62 @@
+{
+  "name": "eest__tests_benchmark_compute_eip7928_block_level_access_lists_test_block_access_list_py_test_mixed_dependency_graph_fork_Amsterdam-blockchain_test-half_max_txs-group_size_5-benchmark-gas-value_30M__block1",
+  "timestamp_completed": "2026-07-30T17:25:21.896275414Z",
+  "metadata": {
+    "block_index": 1,
+    "block_number": 2,
+    "block_used_gas": 29932810,
+    "chain_id": 1,
+    "fixture_format": "eest",
+    "network": "Amsterdam",
+    "opcode_count": {
+      "ADD": 539,
+      "CALLDATALOAD": 2,
+      "CALLDATASIZE": 2,
+      "CALLER": 6,
+      "DUP1": 14,
+      "DUP2": 11,
+      "DUP3": 12,
+      "EQ": 18,
+      "GAS": 200340,
+      "GT": 200348,
+      "ISZERO": 2,
+      "JUMP": 4,
+      "JUMPDEST": 200374,
+      "JUMPI": 200368,
+      "MLOAD": 530,
+      "MOD": 2,
+      "MSTORE": 200870,
+      "MUL": 4,
+      "NUMBER": 1,
+      "PC": 200340,
+      "POP": 12,
+      "PUSH0": 34,
+      "PUSH1": 603715,
+      "PUSH2": 200365,
+      "PUSH20": 6,
+      "PUSH3": 2,
+      "PUSH32": 4,
+      "PUSH4": 200340,
+      "RETURN": 4,
+      "SHA3": 200340,
+      "SLOAD": 546,
+      "SSTORE": 549,
+      "STOP": 532,
+      "SUB": 200345,
+      "SWAP1": 5,
+      "SWAP2": 4,
+      "SWAP3": 4,
+      "TIMESTAMP": 2
+    },
+    "original_test_name": "tests/benchmark/compute/eip7928_block_level_access_lists/test_block_access_list.py::test_mixed_dependency_graph[fork_Amsterdam-blockchain_test-half_max_txs-group_size_5-benchmark-gas-value_30M]",
+    "source_path": "blockchain_tests/for_amsterdam_at_0030M/compute/eip7928_block_level_access_lists/block_access_list/mixed_dependency_graph.json"
+  },
+  "proving": {
+    "success": {
+      "output_matched": true,
+      "proof_size": 316119,
+      "proving_time_ms": 4446,
+      "verification_time_ms": 14
+    }
+  }
+}

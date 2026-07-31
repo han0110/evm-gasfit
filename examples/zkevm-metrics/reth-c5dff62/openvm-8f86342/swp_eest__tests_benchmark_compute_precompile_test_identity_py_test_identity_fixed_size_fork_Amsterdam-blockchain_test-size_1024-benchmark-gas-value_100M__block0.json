@@ -1,0 +1,57 @@
+{
+  "name": "eest__tests_benchmark_compute_precompile_test_identity_py_test_identity_fixed_size_fork_Amsterdam-blockchain_test-size_1024-benchmark-gas-value_100M__block0",
+  "timestamp_completed": "2026-07-31T00:11:11.552830134Z",
+  "metadata": {
+    "block_index": 0,
+    "block_number": 1,
+    "block_used_gas": 100000000,
+    "chain_id": 1,
+    "fixture_format": "eest",
+    "network": "Amsterdam",
+    "opcode_count": {
+      "ADD": 9,
+      "CALLDATALOAD": 2,
+      "CALLDATASIZE": 2,
+      "CALLER": 6,
+      "CODECOPY": 6,
+      "DUP1": 14,
+      "DUP2": 11,
+      "DUP3": 12,
+      "EQ": 18,
+      "GAS": 440124,
+      "GT": 8,
+      "ISZERO": 2,
+      "JUMP": 75,
+      "JUMPDEST": 111,
+      "JUMPI": 28,
+      "MOD": 2,
+      "MUL": 4,
+      "NUMBER": 1,
+      "POP": 440136,
+      "PUSH0": 1320406,
+      "PUSH1": 440252,
+      "PUSH2": 440155,
+      "PUSH20": 6,
+      "PUSH3": 2,
+      "PUSH32": 4,
+      "RETURN": 4,
+      "SLOAD": 16,
+      "SSTORE": 19,
+      "STATICCALL": 440124,
+      "STOP": 2,
+      "SUB": 5,
+      "SWAP1": 5,
+      "SWAP2": 4,
+      "SWAP3": 4,
+      "TIMESTAMP": 2
+    },
+    "original_test_name": "tests/benchmark/compute/precompile/test_identity.py::test_identity_fixed_size[fork_Amsterdam-blockchain_test-size_1024-benchmark-gas-value_100M]",
+    "source_path": "blockchain_tests/for_amsterdam_at_0100M/compute/precompile/identity/identity_fixed_size.json",
+    "target_opcode": "IDENTITY"
+  },
+  "proving": {
+    "crashed": {
+      "reason": "Prove job ere-ccb944079b8843a9913d234d58284b12 failed: step 'unknown' failed: Parallel app prove failed: VM exited with non-zero exit code: 1"
+    }
+  }
+}

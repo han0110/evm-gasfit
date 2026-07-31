@@ -1,0 +1,58 @@
+{
+  "name": "eest__tests_benchmark_compute_instruction_test_arithmetic_py_test_exp_bench_arithmetic_fork_Amsterdam-blockchain_test-exp_3-base_7-benchmark-gas-value_30M__block0",
+  "timestamp_completed": "2026-07-30T17:34:58.331182486Z",
+  "metadata": {
+    "block_index": 0,
+    "block_number": 1,
+    "block_used_gas": 30000000,
+    "chain_id": 1,
+    "fixture_format": "eest",
+    "network": "Amsterdam",
+    "opcode_count": {
+      "ADD": 9,
+      "CALLDATALOAD": 6,
+      "CALLDATASIZE": 2,
+      "CALLER": 6,
+      "DUP1": 14,
+      "DUP2": 18600,
+      "DUP3": 12,
+      "EQ": 18,
+      "EXP": 18585,
+      "GT": 8,
+      "ISZERO": 2,
+      "JUMP": 4,
+      "JUMPDEST": 36,
+      "JUMPI": 28,
+      "MOD": 2,
+      "MUL": 4,
+      "NUMBER": 1,
+      "POP": 12,
+      "PUSH0": 34,
+      "PUSH1": 49,
+      "PUSH2": 25,
+      "PUSH20": 6,
+      "PUSH3": 2,
+      "PUSH32": 4,
+      "RETURN": 4,
+      "SLOAD": 16,
+      "SSTORE": 19,
+      "STOP": 2,
+      "SUB": 5,
+      "SWAP1": 5,
+      "SWAP2": 4,
+      "SWAP3": 4,
+      "TIMESTAMP": 2
+    },
+    "original_test_name": "tests/benchmark/compute/instruction/test_arithmetic.py::test_exp_bench_arithmetic[fork_Amsterdam-blockchain_test-exp_3-base_7-benchmark-gas-value_30M]",
+    "source_path": "blockchain_tests/for_amsterdam_at_0030M/compute/instruction/arithmetic/exp_bench_arithmetic.json",
+    "target_opcode": "EXP"
+  },
+  "proving": {
+    "success": {
+      "output_matched": true,
+      "proof_size": 316119,
+      "proving_time_ms": 9531,
+      "verification_time_ms": 13
+    }
+  }
+}

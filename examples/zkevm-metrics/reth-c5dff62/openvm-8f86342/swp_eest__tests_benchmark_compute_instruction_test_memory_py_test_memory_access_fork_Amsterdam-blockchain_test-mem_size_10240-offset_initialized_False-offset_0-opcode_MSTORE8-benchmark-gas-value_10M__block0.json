@@ -1,0 +1,58 @@
+{
+  "name": "eest__tests_benchmark_compute_instruction_test_memory_py_test_memory_access_fork_Amsterdam-blockchain_test-mem_size_10240-offset_initialized_False-offset_0-opcode_MSTORE8-benchmark-gas-value_10M__block0",
+  "timestamp_completed": "2026-07-30T16:39:41.343165235Z",
+  "metadata": {
+    "block_index": 0,
+    "block_number": 1,
+    "block_used_gas": 10000000,
+    "chain_id": 1,
+    "fixture_format": "eest",
+    "network": "Amsterdam",
+    "opcode_count": {
+      "ADD": 9,
+      "CALLDATALOAD": 2,
+      "CALLDATASIZE": 2,
+      "CALLER": 6,
+      "DUP1": 14,
+      "DUP2": 2218506,
+      "DUP3": 12,
+      "EQ": 18,
+      "GT": 8,
+      "ISZERO": 2,
+      "JUMP": 54,
+      "JUMPDEST": 85,
+      "JUMPI": 28,
+      "MOD": 2,
+      "MSTORE8": 1109248,
+      "MUL": 4,
+      "NUMBER": 1,
+      "POP": 12,
+      "PUSH0": 34,
+      "PUSH1": 98,
+      "PUSH2": 26,
+      "PUSH20": 6,
+      "PUSH3": 2,
+      "PUSH32": 4,
+      "RETURN": 4,
+      "SLOAD": 16,
+      "SSTORE": 19,
+      "STOP": 2,
+      "SUB": 5,
+      "SWAP1": 5,
+      "SWAP2": 4,
+      "SWAP3": 4,
+      "TIMESTAMP": 2
+    },
+    "original_test_name": "tests/benchmark/compute/instruction/test_memory.py::test_memory_access[fork_Amsterdam-blockchain_test-mem_size_10240-offset_initialized_False-offset_0-opcode_MSTORE8-benchmark-gas-value_10M]",
+    "source_path": "blockchain_tests/for_amsterdam_at_0010M/compute/instruction/memory/memory_access.json",
+    "target_opcode": "MSTORE8"
+  },
+  "proving": {
+    "success": {
+      "output_matched": true,
+      "proof_size": 316119,
+      "proving_time_ms": 2193,
+      "verification_time_ms": 13
+    }
+  }
+}

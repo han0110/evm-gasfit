@@ -1,0 +1,59 @@
+{
+  "name": "eest__tests_benchmark_compute_instruction_test_account_query_py_test_codecopy_fork_Amsterdam-blockchain_test-fixed_src_dst_False-0_bytes-benchmark-gas-value_5M__block0",
+  "timestamp_completed": "2026-07-30T15:32:03.471000747Z",
+  "metadata": {
+    "block_index": 0,
+    "block_number": 1,
+    "block_used_gas": 5000000,
+    "chain_id": 1,
+    "fixture_format": "eest",
+    "network": "Amsterdam",
+    "opcode_count": {
+      "ADD": 9,
+      "CALLDATALOAD": 2,
+      "CALLDATASIZE": 2,
+      "CALLER": 6,
+      "CODECOPY": 191717,
+      "DUP1": 191732,
+      "DUP2": 11,
+      "DUP3": 12,
+      "EQ": 18,
+      "GAS": 383435,
+      "GT": 8,
+      "ISZERO": 2,
+      "JUMP": 33,
+      "JUMPDEST": 64,
+      "JUMPI": 28,
+      "MOD": 383436,
+      "MUL": 4,
+      "NUMBER": 1,
+      "POP": 12,
+      "PUSH0": 34,
+      "PUSH1": 383509,
+      "PUSH2": 25,
+      "PUSH20": 6,
+      "PUSH3": 2,
+      "PUSH32": 5,
+      "RETURN": 4,
+      "SLOAD": 16,
+      "SSTORE": 19,
+      "STOP": 2,
+      "SUB": 5,
+      "SWAP1": 5,
+      "SWAP2": 4,
+      "SWAP3": 4,
+      "TIMESTAMP": 2
+    },
+    "original_test_name": "tests/benchmark/compute/instruction/test_account_query.py::test_codecopy[fork_Amsterdam-blockchain_test-fixed_src_dst_False-0 bytes-benchmark-gas-value_5M]",
+    "source_path": "blockchain_tests/for_amsterdam_at_0005M/compute/instruction/account_query/codecopy.json",
+    "target_opcode": "CODECOPY"
+  },
+  "proving": {
+    "success": {
+      "output_matched": true,
+      "proof_size": 268071,
+      "proving_time_ms": 2004,
+      "verification_time_ms": 12
+    }
+  }
+}

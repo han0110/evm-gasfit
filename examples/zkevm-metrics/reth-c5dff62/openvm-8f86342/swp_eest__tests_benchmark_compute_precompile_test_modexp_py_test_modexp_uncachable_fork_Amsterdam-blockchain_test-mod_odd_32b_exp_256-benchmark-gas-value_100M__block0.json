@@ -1,0 +1,62 @@
+{
+  "name": "eest__tests_benchmark_compute_precompile_test_modexp_py_test_modexp_uncachable_fork_Amsterdam-blockchain_test-mod_odd_32b_exp_256-benchmark-gas-value_100M__block0",
+  "timestamp_completed": "2026-07-31T02:36:59.671387191Z",
+  "metadata": {
+    "block_index": 0,
+    "block_number": 1,
+    "block_used_gas": 99976793,
+    "chain_id": 1,
+    "fixture_format": "eest",
+    "network": "Amsterdam",
+    "opcode_count": {
+      "ADD": 9,
+      "CALLDATACOPY": 6,
+      "CALLDATALOAD": 2,
+      "CALLDATASIZE": 23647,
+      "CALLER": 6,
+      "DUP1": 14,
+      "DUP2": 11,
+      "DUP3": 12,
+      "EQ": 18,
+      "GAS": 47278,
+      "GT": 23647,
+      "ISZERO": 2,
+      "JUMP": 4,
+      "JUMPDEST": 23673,
+      "JUMPI": 23667,
+      "MOD": 2,
+      "MUL": 4,
+      "NUMBER": 1,
+      "PC": 23639,
+      "POP": 23651,
+      "PUSH0": 34,
+      "PUSH1": 94613,
+      "PUSH2": 25,
+      "PUSH20": 6,
+      "PUSH3": 2,
+      "PUSH32": 4,
+      "PUSH4": 47278,
+      "RETURN": 4,
+      "SLOAD": 16,
+      "SSTORE": 19,
+      "STATICCALL": 23639,
+      "STOP": 8,
+      "SUB": 23644,
+      "SWAP1": 5,
+      "SWAP2": 4,
+      "SWAP3": 4,
+      "TIMESTAMP": 2
+    },
+    "original_test_name": "tests/benchmark/compute/precompile/test_modexp.py::test_modexp_uncachable[fork_Amsterdam-blockchain_test-mod_odd_32b_exp_256-benchmark-gas-value_100M]",
+    "source_path": "blockchain_tests/for_amsterdam_at_0100M/compute/precompile/modexp/modexp_uncachable.json",
+    "target_opcode": "MODEXP"
+  },
+  "proving": {
+    "success": {
+      "output_matched": true,
+      "proof_size": 316119,
+      "proving_time_ms": 105729,
+      "verification_time_ms": 14
+    }
+  }
+}

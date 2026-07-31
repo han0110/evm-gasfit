@@ -1,0 +1,60 @@
+{
+  "name": "eest__tests_benchmark_compute_instruction_test_system_py_test_return_revert_fork_Amsterdam-blockchain_test-empty-opcode_RETURN-benchmark-gas-value_10M__block0",
+  "timestamp_completed": "2026-07-30T16:46:41.378516713Z",
+  "metadata": {
+    "block_index": 0,
+    "block_number": 1,
+    "block_used_gas": 10000000,
+    "chain_id": 1,
+    "fixture_format": "eest",
+    "network": "Amsterdam",
+    "opcode_count": {
+      "ADD": 9,
+      "CALLDATACOPY": 1,
+      "CALLDATALOAD": 2,
+      "CALLDATASIZE": 82497,
+      "CALLER": 6,
+      "DUP1": 14,
+      "DUP2": 11,
+      "DUP3": 12,
+      "EQ": 18,
+      "GAS": 82494,
+      "GT": 8,
+      "ISZERO": 2,
+      "JUMP": 39,
+      "JUMPDEST": 70,
+      "JUMPI": 28,
+      "MOD": 2,
+      "MUL": 4,
+      "NUMBER": 1,
+      "POP": 82505,
+      "PUSH0": 247518,
+      "PUSH1": 165066,
+      "PUSH2": 25,
+      "PUSH20": 82500,
+      "PUSH3": 2,
+      "PUSH32": 4,
+      "RETURN": 82497,
+      "SLOAD": 16,
+      "SSTORE": 19,
+      "STATICCALL": 82494,
+      "STOP": 2,
+      "SUB": 5,
+      "SWAP1": 5,
+      "SWAP2": 4,
+      "SWAP3": 4,
+      "TIMESTAMP": 2
+    },
+    "original_test_name": "tests/benchmark/compute/instruction/test_system.py::test_return_revert[fork_Amsterdam-blockchain_test-empty-opcode_RETURN-benchmark-gas-value_10M]",
+    "source_path": "blockchain_tests/for_amsterdam_at_0010M/compute/instruction/system/return_revert.json",
+    "target_opcode": "RETURN"
+  },
+  "proving": {
+    "success": {
+      "output_matched": true,
+      "proof_size": 316119,
+      "proving_time_ms": 3494,
+      "verification_time_ms": 14
+    }
+  }
+}

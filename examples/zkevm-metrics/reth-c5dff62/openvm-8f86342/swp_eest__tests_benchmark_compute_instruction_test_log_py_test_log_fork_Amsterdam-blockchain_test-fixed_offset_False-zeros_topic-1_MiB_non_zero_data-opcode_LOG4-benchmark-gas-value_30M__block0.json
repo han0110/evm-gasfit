@@ -1,0 +1,62 @@
+{
+  "name": "eest__tests_benchmark_compute_instruction_test_log_py_test_log_fork_Amsterdam-blockchain_test-fixed_offset_False-zeros_topic-1_MiB_non_zero_data-opcode_LOG4-benchmark-gas-value_30M__block0",
+  "timestamp_completed": "2026-07-30T17:54:18.085498983Z",
+  "metadata": {
+    "block_index": 0,
+    "block_number": 1,
+    "block_used_gas": 30000000,
+    "chain_id": 1,
+    "fixture_format": "eest",
+    "network": "Amsterdam",
+    "opcode_count": {
+      "ADD": 9,
+      "CALLDATALOAD": 2,
+      "CALLDATASIZE": 2,
+      "CALLER": 6,
+      "CODECOPY": 2,
+      "CODESIZE": 2,
+      "DUP1": 30,
+      "DUP2": 11,
+      "DUP3": 12,
+      "DUP6": 4,
+      "EQ": 18,
+      "GAS": 4,
+      "GT": 8,
+      "ISZERO": 2,
+      "JUMP": 4,
+      "JUMPDEST": 36,
+      "JUMPI": 28,
+      "LOG4": 4,
+      "MOD": 6,
+      "MUL": 4,
+      "NUMBER": 1,
+      "POP": 12,
+      "PUSH0": 36,
+      "PUSH1": 53,
+      "PUSH2": 25,
+      "PUSH20": 6,
+      "PUSH3": 4,
+      "PUSH32": 4,
+      "RETURN": 4,
+      "SLOAD": 16,
+      "SSTORE": 19,
+      "STOP": 2,
+      "SUB": 5,
+      "SWAP1": 5,
+      "SWAP2": 4,
+      "SWAP3": 4,
+      "TIMESTAMP": 2
+    },
+    "original_test_name": "tests/benchmark/compute/instruction/test_log.py::test_log[fork_Amsterdam-blockchain_test-fixed_offset_False-zeros_topic-1_MiB_non_zero_data-opcode_LOG4-benchmark-gas-value_30M]",
+    "source_path": "blockchain_tests/for_amsterdam_at_0030M/compute/instruction/log/log.json",
+    "target_opcode": "LOG4"
+  },
+  "proving": {
+    "success": {
+      "output_matched": true,
+      "proof_size": 268071,
+      "proving_time_ms": 1287,
+      "verification_time_ms": 12
+    }
+  }
+}

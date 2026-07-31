@@ -1,0 +1,62 @@
+{
+  "name": "eest__tests_benchmark_compute_instruction_test_call_context_py_test_returndatacopy_fork_Amsterdam-blockchain_test-fixed_dst_True-return_size_32-mem_size_0-benchmark-gas-value_5M__block0",
+  "timestamp_completed": "2026-07-30T15:41:12.610757571Z",
+  "metadata": {
+    "block_index": 0,
+    "block_number": 1,
+    "block_used_gas": 5000000,
+    "chain_id": 1,
+    "fixture_format": "eest",
+    "network": "Amsterdam",
+    "opcode_count": {
+      "ADD": 9,
+      "CALLDATALOAD": 2,
+      "CALLDATASIZE": 2,
+      "CALLER": 6,
+      "DUP1": 14,
+      "DUP2": 11,
+      "DUP3": 12,
+      "EQ": 18,
+      "GAS": 120,
+      "GT": 8,
+      "ISZERO": 2,
+      "JUMP": 33,
+      "JUMPDEST": 64,
+      "JUMPI": 28,
+      "MOD": 2,
+      "MSTORE8": 90,
+      "MUL": 4,
+      "NUMBER": 1,
+      "POP": 12,
+      "PUSH0": 382900,
+      "PUSH1": 383209,
+      "PUSH2": 25,
+      "PUSH20": 36,
+      "PUSH3": 2,
+      "PUSH32": 4,
+      "RETURN": 34,
+      "RETURNDATACOPY": 382865,
+      "RETURNDATASIZE": 382866,
+      "SLOAD": 16,
+      "SSTORE": 19,
+      "STATICCALL": 30,
+      "STOP": 2,
+      "SUB": 5,
+      "SWAP1": 5,
+      "SWAP2": 4,
+      "SWAP3": 4,
+      "TIMESTAMP": 2
+    },
+    "original_test_name": "tests/benchmark/compute/instruction/test_call_context.py::test_returndatacopy[fork_Amsterdam-blockchain_test-fixed_dst_True-return_size_32-mem_size_0-benchmark-gas-value_5M]",
+    "source_path": "blockchain_tests/for_amsterdam_at_0005M/compute/instruction/call_context/returndatacopy.json",
+    "target_opcode": "RETURNDATACOPY"
+  },
+  "proving": {
+    "success": {
+      "output_matched": true,
+      "proof_size": 316119,
+      "proving_time_ms": 1855,
+      "verification_time_ms": 13
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "name": "eest__tests_benchmark_compute_instruction_test_storage_py_test_storage_access_cold_fork_Amsterdam-blockchain_test-absent_slots_False-SSTORE_new_value_revert-benchmark-gas-value_30M__block1",
+  "timestamp_completed": "2026-07-30T18:13:36.928032275Z",
+  "metadata": {
+    "block_index": 1,
+    "block_number": 2,
+    "block_used_gas": 29987978,
+    "chain_id": 1,
+    "fixture_format": "eest",
+    "network": "Amsterdam",
+    "opcode_count": {
+      "ADD": 279,
+      "CALLDATALOAD": 6,
+      "CALLDATASIZE": 2,
+      "CALLER": 6,
+      "DUP1": 282,
+      "DUP2": 551,
+      "DUP3": 12,
+      "EQ": 18,
+      "GT": 8,
+      "ISZERO": 538,
+      "JUMP": 4,
+      "JUMPDEST": 304,
+      "JUMPI": 296,
+      "MOD": 2,
+      "MUL": 4,
+      "NOT": 270,
+      "NUMBER": 1,
+      "POP": 12,
+      "PUSH0": 34,
+      "PUSH1": 1125,
+      "PUSH2": 25,
+      "PUSH20": 6,
+      "PUSH3": 2,
+      "PUSH32": 4,
+      "RETURN": 4,
+      "SLOAD": 16,
+      "SSTORE": 289,
+      "STOP": 2,
+      "SUB": 543,
+      "SWAP1": 813,
+      "SWAP2": 4,
+      "SWAP3": 4,
+      "TIMESTAMP": 2
+    },
+    "original_test_name": "tests/benchmark/compute/instruction/test_storage.py::test_storage_access_cold[fork_Amsterdam-blockchain_test-absent_slots_False-SSTORE new value, revert-benchmark-gas-value_30M]",
+    "source_path": "blockchain_tests/for_amsterdam_at_0030M/compute/instruction/storage/storage_access_cold.json"
+  },
+  "proving": {
+    "success": {
+      "output_matched": true,
+      "proof_size": 268071,
+      "proving_time_ms": 1096,
+      "verification_time_ms": 13
+    }
+  }
+}

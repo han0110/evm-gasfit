@@ -1,0 +1,61 @@
+{
+  "name": "eest__tests_benchmark_compute_instruction_test_stack_py_test_dup_fork_Amsterdam-blockchain_test-opcode_DUP8-benchmark-gas-value_10M__block0",
+  "timestamp_completed": "2026-07-30T16:42:28.626723011Z",
+  "metadata": {
+    "block_index": 0,
+    "block_number": 1,
+    "block_used_gas": 10000000,
+    "chain_id": 1,
+    "fixture_format": "eest",
+    "network": "Amsterdam",
+    "opcode_count": {
+      "ADD": 9,
+      "CALLDATACOPY": 1,
+      "CALLDATALOAD": 2,
+      "CALLDATASIZE": 3144,
+      "CALLER": 6,
+      "DUP1": 14,
+      "DUP2": 11,
+      "DUP3": 12,
+      "DUP8": 3190231,
+      "EQ": 18,
+      "GAS": 3141,
+      "GT": 8,
+      "ISZERO": 2,
+      "JUMP": 5,
+      "JUMPDEST": 36,
+      "JUMPI": 28,
+      "MOD": 2,
+      "MUL": 4,
+      "NUMBER": 1,
+      "POP": 3152,
+      "PUSH0": 34579,
+      "PUSH1": 46,
+      "PUSH2": 25,
+      "PUSH20": 3147,
+      "PUSH3": 2,
+      "PUSH32": 4,
+      "RETURN": 4,
+      "SLOAD": 16,
+      "SSTORE": 19,
+      "STATICCALL": 3141,
+      "STOP": 3141,
+      "SUB": 5,
+      "SWAP1": 5,
+      "SWAP2": 4,
+      "SWAP3": 4,
+      "TIMESTAMP": 2
+    },
+    "original_test_name": "tests/benchmark/compute/instruction/test_stack.py::test_dup[fork_Amsterdam-blockchain_test-opcode_DUP8-benchmark-gas-value_10M]",
+    "source_path": "blockchain_tests/for_amsterdam_at_0010M/compute/instruction/stack/dup.json",
+    "target_opcode": "DUP8"
+  },
+  "proving": {
+    "success": {
+      "output_matched": true,
+      "proof_size": 316119,
+      "proving_time_ms": 1843,
+      "verification_time_ms": 13
+    }
+  }
+}

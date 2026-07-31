@@ -1,0 +1,62 @@
+{
+  "name": "eest__tests_benchmark_compute_precompile_test_bls12_381_py_test_bls12_381_uncachable_fork_Amsterdam-blockchain_test-bls12_g1msm-benchmark-gas-value_5M__block0",
+  "timestamp_completed": "2026-07-30T16:00:23.250817261Z",
+  "metadata": {
+    "block_index": 0,
+    "block_number": 1,
+    "block_used_gas": 4996631,
+    "chain_id": 1,
+    "fixture_format": "eest",
+    "network": "Amsterdam",
+    "opcode_count": {
+      "ADD": 9,
+      "CALLDATACOPY": 1,
+      "CALLDATALOAD": 2,
+      "CALLDATASIZE": 413,
+      "CALLER": 6,
+      "DUP1": 14,
+      "DUP2": 11,
+      "DUP3": 12,
+      "EQ": 18,
+      "GAS": 820,
+      "GT": 418,
+      "ISZERO": 2,
+      "JUMP": 4,
+      "JUMPDEST": 444,
+      "JUMPI": 438,
+      "MOD": 2,
+      "MUL": 4,
+      "NUMBER": 1,
+      "PC": 410,
+      "POP": 422,
+      "PUSH0": 34,
+      "PUSH1": 1687,
+      "PUSH2": 25,
+      "PUSH20": 6,
+      "PUSH3": 2,
+      "PUSH32": 4,
+      "PUSH4": 820,
+      "RETURN": 4,
+      "SLOAD": 16,
+      "SSTORE": 19,
+      "STATICCALL": 410,
+      "STOP": 3,
+      "SUB": 415,
+      "SWAP1": 5,
+      "SWAP2": 4,
+      "SWAP3": 4,
+      "TIMESTAMP": 2
+    },
+    "original_test_name": "tests/benchmark/compute/precompile/test_bls12_381.py::test_bls12_381_uncachable[fork_Amsterdam-blockchain_test-bls12_g1msm-benchmark-gas-value_5M]",
+    "source_path": "blockchain_tests/for_amsterdam_at_0005M/compute/precompile/bls12_381/bls12_381_uncachable.json",
+    "target_opcode": "BLS12_G1MSM"
+  },
+  "proving": {
+    "success": {
+      "output_matched": true,
+      "proof_size": 268071,
+      "proving_time_ms": 1913,
+      "verification_time_ms": 12
+    }
+  }
+}

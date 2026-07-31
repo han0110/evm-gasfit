@@ -1,0 +1,62 @@
+{
+  "name": "eest__tests_benchmark_compute_precompile_test_blake2f_py_test_blake2f_uncachable_fork_Amsterdam-blockchain_test-num_rounds_1-benchmark-gas-value_30M__block0",
+  "timestamp_completed": "2026-07-30T18:28:25.603890282Z",
+  "metadata": {
+    "block_index": 0,
+    "block_number": 1,
+    "block_used_gas": 29999844,
+    "chain_id": 1,
+    "fixture_format": "eest",
+    "network": "Amsterdam",
+    "opcode_count": {
+      "ADD": 9,
+      "CALLDATACOPY": 2,
+      "CALLDATALOAD": 2,
+      "CALLDATASIZE": 205253,
+      "CALLER": 6,
+      "DUP1": 14,
+      "DUP2": 11,
+      "DUP3": 12,
+      "EQ": 18,
+      "GAS": 410498,
+      "GT": 205257,
+      "ISZERO": 2,
+      "JUMP": 4,
+      "JUMPDEST": 205283,
+      "JUMPI": 205277,
+      "MOD": 2,
+      "MUL": 4,
+      "NUMBER": 1,
+      "PC": 205249,
+      "POP": 205261,
+      "PUSH0": 34,
+      "PUSH1": 821045,
+      "PUSH2": 25,
+      "PUSH20": 6,
+      "PUSH3": 2,
+      "PUSH32": 4,
+      "PUSH4": 410498,
+      "RETURN": 4,
+      "SLOAD": 16,
+      "SSTORE": 19,
+      "STATICCALL": 205249,
+      "STOP": 4,
+      "SUB": 205254,
+      "SWAP1": 5,
+      "SWAP2": 4,
+      "SWAP3": 4,
+      "TIMESTAMP": 2
+    },
+    "original_test_name": "tests/benchmark/compute/precompile/test_blake2f.py::test_blake2f_uncachable[fork_Amsterdam-blockchain_test-num_rounds_1-benchmark-gas-value_30M]",
+    "source_path": "blockchain_tests/for_amsterdam_at_0030M/compute/precompile/blake2f/blake2f_uncachable.json",
+    "target_opcode": "STATICCALL"
+  },
+  "proving": {
+    "success": {
+      "output_matched": true,
+      "proof_size": 316119,
+      "proving_time_ms": 7148,
+      "verification_time_ms": 13
+    }
+  }
+}

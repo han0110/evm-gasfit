@@ -1,0 +1,62 @@
+{
+  "name": "eest__tests_benchmark_compute_precompile_test_ripemd160_py_test_ripemd160_uncachable_fork_Amsterdam-blockchain_test-size_32-benchmark-gas-value_5M__block0",
+  "timestamp_completed": "2026-07-30T16:14:56.089461779Z",
+  "metadata": {
+    "block_index": 0,
+    "block_number": 1,
+    "block_used_gas": 4998493,
+    "chain_id": 1,
+    "fixture_format": "eest",
+    "network": "Amsterdam",
+    "opcode_count": {
+      "ADD": 9,
+      "CALLDATACOPY": 1,
+      "CALLDATALOAD": 2,
+      "CALLDATASIZE": 3,
+      "CALLER": 6,
+      "DUP1": 14,
+      "DUP2": 11,
+      "DUP3": 12,
+      "EQ": 18,
+      "GAS": 11508,
+      "GT": 5762,
+      "ISZERO": 2,
+      "JUMP": 4,
+      "JUMPDEST": 5788,
+      "JUMPI": 5782,
+      "MOD": 2,
+      "MUL": 4,
+      "NUMBER": 1,
+      "PC": 5754,
+      "POP": 5766,
+      "PUSH0": 34,
+      "PUSH1": 28817,
+      "PUSH2": 25,
+      "PUSH20": 6,
+      "PUSH3": 2,
+      "PUSH32": 4,
+      "PUSH4": 11508,
+      "RETURN": 4,
+      "SLOAD": 16,
+      "SSTORE": 19,
+      "STATICCALL": 5754,
+      "STOP": 3,
+      "SUB": 5759,
+      "SWAP1": 5,
+      "SWAP2": 4,
+      "SWAP3": 4,
+      "TIMESTAMP": 2
+    },
+    "original_test_name": "tests/benchmark/compute/precompile/test_ripemd160.py::test_ripemd160_uncachable[fork_Amsterdam-blockchain_test-size_32-benchmark-gas-value_5M]",
+    "source_path": "blockchain_tests/for_amsterdam_at_0005M/compute/precompile/ripemd160/ripemd160_uncachable.json",
+    "target_opcode": "RIPEMD-160"
+  },
+  "proving": {
+    "success": {
+      "output_matched": true,
+      "proof_size": 268071,
+      "proving_time_ms": 1764,
+      "verification_time_ms": 12
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "name": "eest__tests_benchmark_compute_instruction_test_memory_py_test_mcopy_fork_Amsterdam-blockchain_test-fixed_src_dst_False-copy_size_0-mem_size_32-benchmark-gas-value_10M__block0",
+  "timestamp_completed": "2026-07-30T16:36:27.487679412Z",
+  "metadata": {
+    "block_index": 0,
+    "block_number": 1,
+    "block_used_gas": 10000000,
+    "chain_id": 1,
+    "fixture_format": "eest",
+    "network": "Amsterdam",
+    "opcode_count": {
+      "ADD": 9,
+      "CALLDATALOAD": 2,
+      "CALLDATASIZE": 2,
+      "CALLER": 6,
+      "DUP1": 14,
+      "DUP2": 11,
+      "DUP3": 12,
+      "EQ": 18,
+      "GAS": 768096,
+      "GT": 8,
+      "ISZERO": 2,
+      "JUMP": 68,
+      "JUMPDEST": 99,
+      "JUMPI": 28,
+      "MCOPY": 383952,
+      "MOD": 767906,
+      "MSTORE8": 192,
+      "MUL": 4,
+      "NUMBER": 1,
+      "POP": 12,
+      "PUSH0": 98,
+      "PUSH1": 1152095,
+      "PUSH2": 25,
+      "PUSH20": 6,
+      "PUSH3": 2,
+      "PUSH32": 4,
+      "RETURN": 4,
+      "SLOAD": 16,
+      "SSTORE": 19,
+      "STOP": 2,
+      "SUB": 5,
+      "SWAP1": 5,
+      "SWAP2": 4,
+      "SWAP3": 4,
+      "TIMESTAMP": 2
+    },
+    "original_test_name": "tests/benchmark/compute/instruction/test_memory.py::test_mcopy[fork_Amsterdam-blockchain_test-fixed_src_dst_False-copy_size_0-mem_size_32-benchmark-gas-value_10M]",
+    "source_path": "blockchain_tests/for_amsterdam_at_0010M/compute/instruction/memory/mcopy.json",
+    "target_opcode": "MCOPY"
+  },
+  "proving": {
+    "success": {
+      "output_matched": true,
+      "proof_size": 316119,
+      "proving_time_ms": 2535,
+      "verification_time_ms": 13
+    }
+  }
+}

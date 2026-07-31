@@ -1,0 +1,59 @@
+{
+  "name": "eest__tests_benchmark_compute_instruction_test_memory_py_test_memory_access_fork_Amsterdam-blockchain_test-mem_size_256-offset_initialized_False-offset_31-opcode_MLOAD-benchmark-gas-value_60M__block0",
+  "timestamp_completed": "2026-07-27T06:14:48.070175775Z",
+  "metadata": {
+    "block_index": 0,
+    "block_number": 1,
+    "block_used_gas": 60000000,
+    "chain_id": 1,
+    "fixture_format": "eest",
+    "network": "Amsterdam",
+    "opcode_count": {
+      "ADD": 9,
+      "CALLDATALOAD": 2,
+      "CALLDATASIZE": 2,
+      "CALLER": 6,
+      "DUP1": 7491986,
+      "DUP2": 11,
+      "DUP3": 12,
+      "EQ": 18,
+      "GT": 8,
+      "ISZERO": 2,
+      "JUMP": 344,
+      "JUMPDEST": 378,
+      "JUMPI": 28,
+      "MLOAD": 7491972,
+      "MOD": 2,
+      "MSTORE8": 4,
+      "MUL": 4,
+      "NUMBER": 1,
+      "POP": 7491980,
+      "PUSH0": 34,
+      "PUSH1": 401,
+      "PUSH2": 25,
+      "PUSH20": 6,
+      "PUSH3": 2,
+      "PUSH32": 4,
+      "RETURN": 4,
+      "SLOAD": 16,
+      "SSTORE": 19,
+      "STOP": 2,
+      "SUB": 5,
+      "SWAP1": 5,
+      "SWAP2": 4,
+      "SWAP3": 4,
+      "TIMESTAMP": 2
+    },
+    "original_test_name": "tests/benchmark/compute/instruction/test_memory.py::test_memory_access[fork_Amsterdam-blockchain_test-mem_size_256-offset_initialized_False-offset_31-opcode_MLOAD-benchmark-gas-value_60M]",
+    "source_path": "blockchain_tests/for_amsterdam_at_0060M/compute/instruction/memory/memory_access.json",
+    "target_opcode": "MLOAD"
+  },
+  "proving": {
+    "success": {
+      "output_matched": true,
+      "proof_size": 316119,
+      "proving_time_ms": 8061,
+      "verification_time_ms": 13
+    }
+  }
+}
